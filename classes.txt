@@ -1,0 +1,17 @@
+Person
+Head
+Face
+Glasses
+Face-mask-medical
+Face-guard
+Ear
+Earmuffs
+Hands
+Gloves
+Foot
+Shoes
+Safety-vest
+Tools
+Helmet
+Medical-suit
+Safety-suit
